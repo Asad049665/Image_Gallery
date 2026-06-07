@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Image Gallery</h1>
+
+<div class="gallery">
+    <img src="c:\Users\DELL\Documents\Iphone13.jpg" onclick="openImage(this)">
+    <img src="c:\Users\DELL\Documents\Iphone14.jpg" onclick="openImage(this)">
+    <img src="c:\Users\DELL\Documents\Iphone15.jpg" onclick="openImage(this)">
+</div>
+
+<div id="lightbox">
+    <span onclick="closeImage()">×</span>
+    <img id="bigImage">
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
